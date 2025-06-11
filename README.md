@@ -1,74 +1,72 @@
-# SpringBoot+Vue2音乐网站
+# 音乐平台项目
 
-#### 1、介绍
-本项目基于Java语言进行开发，前端使用`Vue2`、`Element UI`，后端使用`Springboot`、`Mybatis`等技术进行开发，数据库采用`MySQL`数据库
+[![Spring Boot](https://img.shields.io/badge/Spring_Boot-2.7.3-green.svg)](https://spring.io/projects/spring-boot)
+[![Spring Cloud](https://img.shields.io/badge/Spring_Cloud-2021.0.4-blue.svg)](https://spring.io/projects/spring-cloud)
+[![Vue.js](https://img.shields.io/badge/Vue.js-3.2.13-brightgreen.svg)](https://vuejs.org/)
+[![License](https://img.shields.io/badge/license-MIT-orange.svg)](LICENSE)
 
-#### 2、软件架构
-采用Maven聚合工程方式搭建项目。前端使用Vue2，后端采用SpringBoot
+基于SpringBoot + SpringCloud + Vue3的分布式音乐平台，包含用户系统、音乐管理、歌单推荐、在线播放等核心功能。
 
-#### 3、使用说明
-<font color="red">前端：</font>
+## 技术栈
+### 后端
+- **核心框架**: Spring Boot 2.7.3 + Spring Cloud 2021.0.4
+- **服务注册**: Nacos
+- **服务调用**: OpenFeign
+- **负载均衡**: Ribbon
+- **熔断降级**: Hystrix/Sentinel
+- **配置中心**: Spring Cloud Config
+- **数据库**: MySQL 8.0 + Redis 6 + Elasticsearch 7
+- **文件存储**: MinIO/阿里云OSS
+- **安全框架**: Spring Security + JWT
 
-```cmd
-1.  cd music-user-website / cd music-admin-website
-2.  npm install
-3.  npm run dev
-```
+### 前端
+- **框架**: Vue 2 + TypeScript
+- **UI库**: Element Plus
+- **状态管理**: Pinia
+- **路由**: Vue Router 
+- **构建工具**: webpack
 
-#### 4、后端：
-1. IDEA导入项目(`music-admin`)
-2. 打开mapper下的`application.yml`修改数据库连接配置
-3. 运行 `ApiApplication.java`
+### 部署
+- **容器化**: Docker
+- **编排**: Docker Compose
+- **网关**: Spring Cloud Gateway
+- **监控**: Spring Boot Admin + Prometheus
 
-#### 项目截图
+## 功能模块
+| 模块         | 功能描述                     |
+|--------------|------------------------------|
+| 用户中心     | 注册/登录/个人资料/会员体系  |
+| 音乐管理     | 歌曲上传/分类/标签/版权管理  |
+| 歌单系统     | 创建/收藏/分享/智能推荐      |
+| 播放引擎     | 在线播放/歌词同步/音质选择   |
+| 社交互动     | 评论/点赞/关注/动态分享      |
+| 数据分析     | 听歌统计/热门榜单/个性化推荐 |
 
-* 首页
+## 快速开始
+### 环境准备
+- JDK 17+
+- Node.js 16+
+- MySQL 8.0+
+- Redis 6.0+
+- Maven 3.8+
 
-![index](https://gitee.com/juanlianjmx/project-readme-image/raw/master/music-image/index.png)
+### 后端启动
+```bash
+# 克隆项目
+git clone https://github.com/yourusername/music-platform.git
 
+# 启动注册中心
+cd music-eureka-server
+mvn spring-boot:run
 
+# 启动用户服务
+cd ../user-service
+mvn spring-boot:run
 
-* 歌单
+# 启动音乐服务
+cd ../music-service
+mvn spring-boot:run
 
-![songlist](https://gitee.com/juanlianjmx/project-readme-image/raw/master/music-image/songlist.png)
-
-
-
-* 歌手
-
-![singer](https://gitee.com/juanlianjmx/project-readme-image/raw/master/music-image/singer.png)
-
-
-
-* 歌词显示
-
-![lyric](https://gitee.com/juanlianjmx/project-readme-image/raw/master/music-image/lyric.png)
-
-
-
-* 歌手简介
-
-![info](https://gitee.com/juanlianjmx/project-readme-image/raw/master/music-image/info.png)
-
-
-
-* 用户管理
-
-![user](https://gitee.com/juanlianjmx/project-readme-image/raw/master/music-image/user.png)
-
-
-
-* 歌单管理
-
-![songlist-manger](https://gitee.com/juanlianjmx/project-readme-image/raw/master/music-image/songlist-manger.png)
-
-
-
-其它......
-
-#### 参与贡献
-
-1.  Fork 本仓库
-2.  新建 `dev`分支
-3.  提交代码
-4.  新建 Pull Request
+# 启动网关
+cd ../api-gateway
+mvn spring-boot:run
