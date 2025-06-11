@@ -80,5 +80,5 @@ export default {
     margin-top: 25px;
     border-radius: 12px;
 }
-@import '@/assets/css/singer-album.scss'
+@import '../assets/css/singer-album.scss';
 </style>

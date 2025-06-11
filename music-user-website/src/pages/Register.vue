@@ -28,7 +28,7 @@
 </template>
 
 <script>
-import LoginLogo from '@/components/LoginLogo' 
+import LoginLogo from '@/components/LoginLogo'
 import { getCode, registerConsumer } from '@/api/http'
 import { mixin } from '@/mixins/utils'
 export default {
@@ -123,5 +123,5 @@ export default {
     height: 100%;
     cursor: pointer;
 }
-@import '@/assets/css/sign-up.scss'
+@import '../assets/css/sign-up.scss';
 </style>

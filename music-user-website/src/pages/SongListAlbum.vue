@@ -166,5 +166,5 @@ export default {
     margin-top: 25px;
     border-radius: 12px;
 }
-@import '@/assets/css/song-list-album.scss'
+@import '../assets/css/song-list-album.scss';
 </style>

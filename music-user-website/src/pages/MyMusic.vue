@@ -24,7 +24,7 @@
 </template>
 
 <script>
-import {mixin} from '@/mixins/utils' 
+import {mixin} from '@/mixins/utils'
 import { mapGetters } from 'vuex';
 import { selectConsumerById, getConsumerFavorite, getSongById } from '@/api/http'
 import AlbumContent from '@/components/AlbumContent'
@@ -89,5 +89,5 @@ export default {
     margin-left: 47%;
     padding: 10px;
 }
-@import '@/assets/css/my-music.scss'
+@import '../assets/css/my-music.scss';
 </style>

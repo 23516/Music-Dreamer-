@@ -39,5 +39,5 @@ export default {
 </script>
 
 <style lang="scss" scoped>
-@import '@/assets/css/search.scss'
+@import '../assets/css/search.scss';
 </style>
