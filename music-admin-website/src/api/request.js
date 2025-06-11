@@ -14,7 +14,7 @@ axios.defaults.baseURL = "http://localhost:9527/";
 axios.interceptors.response.use(
     response => {
         // 如果 response里面的status是200说明请求成功
-        if (response.status == 200) {
+        if (response.status === 200) {
             return Promise.resolve(response);
         } else {
             return Promise.reject(response);

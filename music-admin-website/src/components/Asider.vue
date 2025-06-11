@@ -1,19 +1,6 @@
 <template>
-    <!-- <div class="sidebar">
-        <el-menu class="sidebar-el-menu" :default-active="onRoutes" :collapse="collapse" background-color="#334256"
-            text-color="#fff" active-text-color="#20a0ff" router>
-            <template v-for="item in items">
-                <template>
-                    <el-menu-item :index="item.index" :key="item.index">
-                        <i :class="item.icon" />
-                        <span>{{ item.title }}</span>
-                    </el-menu-item>
-                </template>
-            </template>
-        </el-menu>
-    </div> -->
 
-    <div class="sidebar">
+   <div class="sidebar">
         <el-menu class="sidebar-el-menu" background-color="#334256" :collapse="collapse" :default-active="onRoutes"
             text-color="#ffffff" active-text-color="#20a0ff" router>
             <menu-tree :menuList="menuList"></menu-tree>
