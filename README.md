@@ -1,39 +1,74 @@
-#  Music Dreamer悦享音乐
+# SpringBoot+Vue2音乐网站
 
-#### 介绍
-{**以下是 Gitee 平台说明，您可以替换此简介**
-Gitee 是 OSCHINA 推出的基于 Git 的代码托管平台（同时支持 SVN）。专为开发者提供稳定、高效、安全的云端软件开发协作平台
-无论是个人、团队、或是企业，都能够用 Gitee 实现代码托管、项目管理、协作开发。企业项目请看 [https://gitee.com/enterprises](https://gitee.com/enterprises)}
+#### 1、介绍
+本项目基于Java语言进行开发，前端使用`Vue2`、`Element UI`，后端使用`Springboot`、`Mybatis`等技术进行开发，数据库采用`MySQL`数据库
 
-#### 软件架构
-软件架构说明
+#### 2、软件架构
+采用Maven聚合工程方式搭建项目。前端使用Vue2，后端采用SpringBoot
+
+#### 3、使用说明
+<font color="red">前端：</font>
+
+```cmd
+1.  cd music-user-website / cd music-admin-website
+2.  npm install
+3.  npm run dev
+```
+
+#### 4、后端：
+1. IDEA导入项目(`music-admin`)
+2. 打开mapper下的`application.yml`修改数据库连接配置
+3. 运行 `ApiApplication.java`
+
+#### 项目截图
+
+* 首页
+
+![index](https://gitee.com/juanlianjmx/project-readme-image/raw/master/music-image/index.png)
 
 
-#### 安装教程
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+* 歌单
 
-#### 使用说明
+![songlist](https://gitee.com/juanlianjmx/project-readme-image/raw/master/music-image/songlist.png)
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+
+
+* 歌手
+
+![singer](https://gitee.com/juanlianjmx/project-readme-image/raw/master/music-image/singer.png)
+
+
+
+* 歌词显示
+
+![lyric](https://gitee.com/juanlianjmx/project-readme-image/raw/master/music-image/lyric.png)
+
+
+
+* 歌手简介
+
+![info](https://gitee.com/juanlianjmx/project-readme-image/raw/master/music-image/info.png)
+
+
+
+* 用户管理
+
+![user](https://gitee.com/juanlianjmx/project-readme-image/raw/master/music-image/user.png)
+
+
+
+* 歌单管理
+
+![songlist-manger](https://gitee.com/juanlianjmx/project-readme-image/raw/master/music-image/songlist-manger.png)
+
+
+
+其它......
 
 #### 参与贡献
 
 1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
+2.  新建 `dev`分支
 3.  提交代码
 4.  新建 Pull Request
-
-
-#### 特技
-
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)

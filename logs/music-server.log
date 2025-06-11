@@ -471,3 +471,106 @@
 2025-06-11 17:15:52,361 [DEBUG] [http-nio-9527-exec-9] com.xiaoyu.dao.BannerMapper.getTop4Banner [BaseJdbcLogger.java : 137] ==> Parameters: 
 2025-06-11 17:15:52,367 [DEBUG] [http-nio-9527-exec-8] com.xiaoyu.dao.SingerMapper.selectAll [BaseJdbcLogger.java : 137] <==      Total: 5
 2025-06-11 17:15:52,369 [DEBUG] [http-nio-9527-exec-9] com.xiaoyu.dao.BannerMapper.getTop4Banner [BaseJdbcLogger.java : 137] <==      Total: 0
+2025-06-11 17:31:19,956 [INFO] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource [DruidDataSource.java : 2032] {dataSource-1} closing ...
+2025-06-11 17:31:19,991 [INFO] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource [DruidDataSource.java : 2104] {dataSource-1} closed
+2025-06-11 18:04:50,121 [INFO] [main] com.xiaoyu.MusicWebsiteApplication [StartupInfoLogger.java : 55] Starting MusicWebsiteApplication using Java 1.8.0_351 on LAPTOP-SRUL6ICU with PID 72836 (D:\aaaaa\java\IdeaProjects\music-streamer-enjoys-music\music-admin\api\target\classes started by aaa in D:\aaaaa\java\IdeaProjects\music-streamer-enjoys-music)
+2025-06-11 18:04:50,127 [INFO] [main] com.xiaoyu.MusicWebsiteApplication [SpringApplication.java : 640] No active profile set, falling back to 1 default profile: "default"
+2025-06-11 18:04:51,635 [WARN] [main] org.mybatis.spring.mapper.ClassPathMapperScanner [Logger.java : 44] No MyBatis mapper was found in '[com.xiaoyu]' package. Please check your configuration.
+2025-06-11 18:04:52,291 [INFO] [main] org.springframework.boot.web.embedded.tomcat.TomcatWebServer [TomcatWebServer.java : 108] Tomcat initialized with port(s): 9527 (http)
+2025-06-11 18:04:52,306 [INFO] [main] org.apache.catalina.core.StandardService [DirectJDKLog.java : 173] Starting service [Tomcat]
+2025-06-11 18:04:52,306 [INFO] [main] org.apache.catalina.core.StandardEngine [DirectJDKLog.java : 173] Starting Servlet engine: [Apache Tomcat/9.0.58]
+2025-06-11 18:04:52,471 [INFO] [main] o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/] [DirectJDKLog.java : 173] Initializing Spring embedded WebApplicationContext
+2025-06-11 18:04:52,472 [INFO] [main] o.s.b.web.servlet.context.ServletWebServerApplicationContext [ServletWebServerApplicationContext.java : 290] Root WebApplicationContext: initialization completed in 2259 ms
+2025-06-11 18:04:52,612 [INFO] [main] c.a.d.spring.boot.autoconfigure.DruidDataSourceAutoConfigure [DruidDataSourceAutoConfigure.java : 56] Init DruidDataSource
+2025-06-11 18:04:52,912 [INFO] [main] com.alibaba.druid.pool.DruidDataSource [DruidDataSource.java : 985] {dataSource-1} inited
+2025-06-11 18:04:53,999 [INFO] [main] tk.mybatis.mapper.autoconfigure.MapperCacheDisabler [MapperCacheDisabler.java : 60] Clear tk.mybatis.mapper.util.MsUtil CLASS_CACHE cache.
+2025-06-11 18:04:54,000 [INFO] [main] tk.mybatis.mapper.autoconfigure.MapperCacheDisabler [MapperCacheDisabler.java : 60] Clear tk.mybatis.mapper.genid.GenIdUtil CACHE cache.
+2025-06-11 18:04:54,001 [INFO] [main] tk.mybatis.mapper.autoconfigure.MapperCacheDisabler [MapperCacheDisabler.java : 60] Clear tk.mybatis.mapper.version.VersionUtil CACHE cache.
+2025-06-11 18:04:54,001 [INFO] [main] tk.mybatis.mapper.autoconfigure.MapperCacheDisabler [MapperCacheDisabler.java : 83] Clear EntityHelper entityTableMap cache.
+2025-06-11 18:04:54,099 [INFO] [main] org.springframework.boot.web.embedded.tomcat.TomcatWebServer [TomcatWebServer.java : 220] Tomcat started on port(s): 9527 (http) with context path ''
+2025-06-11 18:04:54,108 [INFO] [main] com.xiaoyu.MusicWebsiteApplication [StartupInfoLogger.java : 61] Started MusicWebsiteApplication in 4.875 seconds (JVM running for 6.585)
+2025-06-11 18:05:30,541 [INFO] [http-nio-9527-exec-3] o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/] [DirectJDKLog.java : 173] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-06-11 18:05:30,542 [INFO] [http-nio-9527-exec-3] org.springframework.web.servlet.DispatcherServlet [FrameworkServlet.java : 525] Initializing Servlet 'dispatcherServlet'
+2025-06-11 18:05:30,543 [INFO] [http-nio-9527-exec-3] org.springframework.web.servlet.DispatcherServlet [FrameworkServlet.java : 547] Completed initialization in 1 ms
+2025-06-11 18:05:30,646 [DEBUG] [http-nio-9527-exec-3] com.xiaoyu.dao.BannerMapper.getTop4Banner [BaseJdbcLogger.java : 137] ==>  Preparing: select id,url,is_show,create_time,update_time from banner where is_show != 0 order by create_time desc limit 0,4
+2025-06-11 18:05:30,646 [DEBUG] [http-nio-9527-exec-2] com.xiaoyu.dao.SongListMapper.selectAll [BaseJdbcLogger.java : 137] ==>  Preparing: select id,title,pic,introduction,style from song_list
+2025-06-11 18:05:30,646 [DEBUG] [http-nio-9527-exec-1] com.xiaoyu.dao.SingerMapper.selectAll [BaseJdbcLogger.java : 137] ==>  Preparing: select id,name,sex,location,introduction,avatar,birthday from singer
+2025-06-11 18:05:30,669 [DEBUG] [http-nio-9527-exec-1] com.xiaoyu.dao.SingerMapper.selectAll [BaseJdbcLogger.java : 137] ==> Parameters: 
+2025-06-11 18:05:30,669 [DEBUG] [http-nio-9527-exec-2] com.xiaoyu.dao.SongListMapper.selectAll [BaseJdbcLogger.java : 137] ==> Parameters: 
+2025-06-11 18:05:30,669 [DEBUG] [http-nio-9527-exec-3] com.xiaoyu.dao.BannerMapper.getTop4Banner [BaseJdbcLogger.java : 137] ==> Parameters: 
+2025-06-11 18:05:30,698 [DEBUG] [http-nio-9527-exec-3] com.xiaoyu.dao.BannerMapper.getTop4Banner [BaseJdbcLogger.java : 137] <==      Total: 0
+2025-06-11 18:05:30,701 [DEBUG] [http-nio-9527-exec-2] com.xiaoyu.dao.SongListMapper.selectAll [BaseJdbcLogger.java : 137] <==      Total: 10
+2025-06-11 18:05:30,702 [DEBUG] [http-nio-9527-exec-1] com.xiaoyu.dao.SingerMapper.selectAll [BaseJdbcLogger.java : 137] <==      Total: 5
+2025-06-11 18:05:42,635 [DEBUG] [http-nio-9527-exec-7] com.xiaoyu.dao.SongListMapper.selectById [BaseJdbcLogger.java : 137] ==>  Preparing: select id,title,pic,introduction,style from song_list where id = ?
+2025-06-11 18:05:42,635 [DEBUG] [http-nio-9527-exec-6] com.xiaoyu.dao.RankMapper.rankNumBySongListId [BaseJdbcLogger.java : 137] ==>  Preparing: select coalesce (count(id),0) as score from ranks where song_list_id = ?
+2025-06-11 18:05:42,635 [DEBUG] [http-nio-9527-exec-5] com.xiaoyu.dao.SongMapper.selectSongBySongListId [BaseJdbcLogger.java : 137] ==>  Preparing: SELECT id,singer_id,name,introduction,create_time,update_time,picture,url,lyric FROM song WHERE id IN ( SELECT song_id FROM song_list sl, list_song ls WHERE sl.id = ls.song_list_id AND song_list_id = ? )
+2025-06-11 18:05:42,636 [DEBUG] [http-nio-9527-exec-6] com.xiaoyu.dao.RankMapper.rankNumBySongListId [BaseJdbcLogger.java : 137] ==> Parameters: 10(Integer)
+2025-06-11 18:05:42,636 [DEBUG] [http-nio-9527-exec-7] com.xiaoyu.dao.SongListMapper.selectById [BaseJdbcLogger.java : 137] ==> Parameters: 10(Integer)
+2025-06-11 18:05:42,636 [DEBUG] [http-nio-9527-exec-5] com.xiaoyu.dao.SongMapper.selectSongBySongListId [BaseJdbcLogger.java : 137] ==> Parameters: 10(Integer)
+2025-06-11 18:05:42,639 [DEBUG] [http-nio-9527-exec-7] com.xiaoyu.dao.SongListMapper.selectById [BaseJdbcLogger.java : 137] <==      Total: 1
+2025-06-11 18:05:42,642 [DEBUG] [http-nio-9527-exec-4] com.xiaoyu.dao.CommentMapper.getSongListCommentById [BaseJdbcLogger.java : 137] ==>  Preparing: select id,consumer_id,`type`,song_id,song_list_id,content,up,create_time,update_time from comment where song_list_id = ?
+2025-06-11 18:05:42,643 [DEBUG] [http-nio-9527-exec-4] com.xiaoyu.dao.CommentMapper.getSongListCommentById [BaseJdbcLogger.java : 137] ==> Parameters: -1(Integer)
+2025-06-11 18:05:42,643 [DEBUG] [http-nio-9527-exec-6] com.xiaoyu.dao.RankMapper.rankNumBySongListId [BaseJdbcLogger.java : 137] <==      Total: 1
+2025-06-11 18:05:42,643 [DEBUG] [http-nio-9527-exec-5] com.xiaoyu.dao.SongMapper.selectSongBySongListId [BaseJdbcLogger.java : 137] <==      Total: 0
+2025-06-11 18:05:42,645 [DEBUG] [http-nio-9527-exec-4] com.xiaoyu.dao.CommentMapper.getSongListCommentById [BaseJdbcLogger.java : 137] <==      Total: 0
+2025-06-11 18:05:47,739 [DEBUG] [http-nio-9527-exec-8] com.xiaoyu.dao.SongListMapper.selectAll [BaseJdbcLogger.java : 137] ==>  Preparing: select id,title,pic,introduction,style from song_list
+2025-06-11 18:05:47,740 [DEBUG] [http-nio-9527-exec-8] com.xiaoyu.dao.SongListMapper.selectAll [BaseJdbcLogger.java : 137] ==> Parameters: 
+2025-06-11 18:05:47,745 [DEBUG] [http-nio-9527-exec-8] com.xiaoyu.dao.SongListMapper.selectAll [BaseJdbcLogger.java : 137] <==      Total: 10
+2025-06-11 18:05:47,752 [DEBUG] [http-nio-9527-exec-9] com.xiaoyu.dao.SingerMapper.selectAll [BaseJdbcLogger.java : 137] ==>  Preparing: select id,name,sex,location,introduction,avatar,birthday from singer
+2025-06-11 18:05:47,753 [DEBUG] [http-nio-9527-exec-9] com.xiaoyu.dao.SingerMapper.selectAll [BaseJdbcLogger.java : 137] ==> Parameters: 
+2025-06-11 18:05:47,755 [DEBUG] [http-nio-9527-exec-10] com.xiaoyu.dao.BannerMapper.getTop4Banner [BaseJdbcLogger.java : 137] ==>  Preparing: select id,url,is_show,create_time,update_time from banner where is_show != 0 order by create_time desc limit 0,4
+2025-06-11 18:05:47,755 [DEBUG] [http-nio-9527-exec-10] com.xiaoyu.dao.BannerMapper.getTop4Banner [BaseJdbcLogger.java : 137] ==> Parameters: 
+2025-06-11 18:05:47,758 [DEBUG] [http-nio-9527-exec-10] com.xiaoyu.dao.BannerMapper.getTop4Banner [BaseJdbcLogger.java : 137] <==      Total: 0
+2025-06-11 18:05:47,758 [DEBUG] [http-nio-9527-exec-9] com.xiaoyu.dao.SingerMapper.selectAll [BaseJdbcLogger.java : 137] <==      Total: 5
+2025-06-11 18:05:50,018 [DEBUG] [http-nio-9527-exec-3] com.xiaoyu.dao.SongListMapper.selectAll [BaseJdbcLogger.java : 137] ==>  Preparing: select id,title,pic,introduction,style from song_list
+2025-06-11 18:05:50,019 [DEBUG] [http-nio-9527-exec-3] com.xiaoyu.dao.SongListMapper.selectAll [BaseJdbcLogger.java : 137] ==> Parameters: 
+2025-06-11 18:05:50,022 [DEBUG] [http-nio-9527-exec-3] com.xiaoyu.dao.SongListMapper.selectAll [BaseJdbcLogger.java : 137] <==      Total: 10
+2025-06-11 18:05:51,229 [DEBUG] [http-nio-9527-exec-2] com.xiaoyu.dao.SingerMapper.selectAll [BaseJdbcLogger.java : 137] ==>  Preparing: select id,name,sex,location,introduction,avatar,birthday from singer
+2025-06-11 18:05:51,231 [DEBUG] [http-nio-9527-exec-2] com.xiaoyu.dao.SingerMapper.selectAll [BaseJdbcLogger.java : 137] ==> Parameters: 
+2025-06-11 18:05:51,233 [DEBUG] [http-nio-9527-exec-2] com.xiaoyu.dao.SingerMapper.selectAll [BaseJdbcLogger.java : 137] <==      Total: 5
+2025-06-11 18:05:52,075 [DEBUG] [http-nio-9527-exec-1] com.xiaoyu.dao.SongMapper.selectSongBySingerId [BaseJdbcLogger.java : 137] ==>  Preparing: select id,singer_id,name,introduction,create_time,update_time,picture,url,lyric from song where singer_id = ?
+2025-06-11 18:05:52,077 [DEBUG] [http-nio-9527-exec-1] com.xiaoyu.dao.SongMapper.selectSongBySingerId [BaseJdbcLogger.java : 137] ==> Parameters: 1(Integer)
+2025-06-11 18:05:52,080 [DEBUG] [http-nio-9527-exec-1] com.xiaoyu.dao.SongMapper.selectSongBySingerId [BaseJdbcLogger.java : 137] <==      Total: 1
+2025-06-11 18:05:52,102 [DEBUG] [http-nio-9527-exec-7] com.xiaoyu.dao.CommentMapper.getSongCommentById [BaseJdbcLogger.java : 137] ==>  Preparing: select id,consumer_id,`type`,song_id,song_list_id,content,up,create_time,update_time from comment where song_id = ?
+2025-06-11 18:05:52,104 [DEBUG] [http-nio-9527-exec-7] com.xiaoyu.dao.CommentMapper.getSongCommentById [BaseJdbcLogger.java : 137] ==> Parameters: 1(Integer)
+2025-06-11 18:05:52,106 [DEBUG] [http-nio-9527-exec-7] com.xiaoyu.dao.CommentMapper.getSongCommentById [BaseJdbcLogger.java : 137] <==      Total: 0
+2025-06-11 18:05:59,595 [DEBUG] [http-nio-9527-exec-6] com.xiaoyu.dao.SingerMapper.selectAll [BaseJdbcLogger.java : 137] ==>  Preparing: select id,name,sex,location,introduction,avatar,birthday from singer
+2025-06-11 18:05:59,596 [DEBUG] [http-nio-9527-exec-6] com.xiaoyu.dao.SingerMapper.selectAll [BaseJdbcLogger.java : 137] ==> Parameters: 
+2025-06-11 18:05:59,602 [DEBUG] [http-nio-9527-exec-6] com.xiaoyu.dao.SingerMapper.selectAll [BaseJdbcLogger.java : 137] <==      Total: 5
+2025-06-11 18:06:43,035 [DEBUG] [http-nio-9527-exec-8] com.xiaoyu.dao.ConsumerMapper.login [BaseJdbcLogger.java : 137] ==>  Preparing: select id,account,password,nick_name,avatar,sex,phone,email,birthday,introduction,location,create_time,update_time from consumer where account = ? and password = MD5(?)
+2025-06-11 18:06:43,037 [DEBUG] [http-nio-9527-exec-8] com.xiaoyu.dao.ConsumerMapper.login [BaseJdbcLogger.java : 137] ==> Parameters: 123@qq.com(String), 123456(String)
+2025-06-11 18:06:43,042 [DEBUG] [http-nio-9527-exec-8] com.xiaoyu.dao.ConsumerMapper.login [BaseJdbcLogger.java : 137] <==      Total: 1
+2025-06-11 18:06:43,060 [DEBUG] [http-nio-9527-exec-10] com.xiaoyu.dao.FavoriteMapper.selectByConsumerId [BaseJdbcLogger.java : 137] ==>  Preparing: select id,consumer_id,type,song_id,song_list_id,create_time from favorite where consumer_id = ?
+2025-06-11 18:06:43,061 [DEBUG] [http-nio-9527-exec-10] com.xiaoyu.dao.FavoriteMapper.selectByConsumerId [BaseJdbcLogger.java : 137] ==> Parameters: 18(Integer)
+2025-06-11 18:06:43,070 [DEBUG] [http-nio-9527-exec-10] com.xiaoyu.dao.FavoriteMapper.selectByConsumerId [BaseJdbcLogger.java : 137] <==      Total: 0
+2025-06-11 18:06:44,756 [DEBUG] [http-nio-9527-exec-9] com.xiaoyu.dao.SongListMapper.selectAll [BaseJdbcLogger.java : 137] ==>  Preparing: select id,title,pic,introduction,style from song_list
+2025-06-11 18:06:44,757 [DEBUG] [http-nio-9527-exec-9] com.xiaoyu.dao.SongListMapper.selectAll [BaseJdbcLogger.java : 137] ==> Parameters: 
+2025-06-11 18:06:44,757 [DEBUG] [http-nio-9527-exec-3] com.xiaoyu.dao.SingerMapper.selectAll [BaseJdbcLogger.java : 137] ==>  Preparing: select id,name,sex,location,introduction,avatar,birthday from singer
+2025-06-11 18:06:44,759 [DEBUG] [http-nio-9527-exec-3] com.xiaoyu.dao.SingerMapper.selectAll [BaseJdbcLogger.java : 137] ==> Parameters: 
+2025-06-11 18:06:44,760 [DEBUG] [http-nio-9527-exec-9] com.xiaoyu.dao.SongListMapper.selectAll [BaseJdbcLogger.java : 137] <==      Total: 10
+2025-06-11 18:06:44,766 [DEBUG] [http-nio-9527-exec-3] com.xiaoyu.dao.SingerMapper.selectAll [BaseJdbcLogger.java : 137] <==      Total: 5
+2025-06-11 18:06:44,789 [DEBUG] [http-nio-9527-exec-2] com.xiaoyu.dao.BannerMapper.getTop4Banner [BaseJdbcLogger.java : 137] ==>  Preparing: select id,url,is_show,create_time,update_time from banner where is_show != 0 order by create_time desc limit 0,4
+2025-06-11 18:06:44,790 [DEBUG] [http-nio-9527-exec-2] com.xiaoyu.dao.BannerMapper.getTop4Banner [BaseJdbcLogger.java : 137] ==> Parameters: 
+2025-06-11 18:06:44,791 [DEBUG] [http-nio-9527-exec-2] com.xiaoyu.dao.BannerMapper.getTop4Banner [BaseJdbcLogger.java : 137] <==      Total: 0
+2025-06-11 18:06:45,864 [DEBUG] [http-nio-9527-exec-1] com.xiaoyu.dao.FavoriteMapper.insert [BaseJdbcLogger.java : 137] ==>  Preparing: insert into favorite ( consumer_id, type, song_id, create_time ) values( ?, ?, ?, now() )
+2025-06-11 18:06:45,865 [DEBUG] [http-nio-9527-exec-1] com.xiaoyu.dao.FavoriteMapper.insert [BaseJdbcLogger.java : 137] ==> Parameters: 18(Integer), 0(Integer), 21(Integer)
+2025-06-11 18:06:45,873 [DEBUG] [http-nio-9527-exec-1] com.xiaoyu.dao.FavoriteMapper.insert [BaseJdbcLogger.java : 137] <==    Updates: 1
+2025-06-11 18:06:54,979 [DEBUG] [http-nio-9527-exec-7] com.xiaoyu.dao.ConsumerMapper.selectById [BaseJdbcLogger.java : 137] ==>  Preparing: select id,account,password,nick_name,avatar,sex,phone,email,birthday,introduction,location,create_time,update_time from consumer where id = ?
+2025-06-11 18:06:54,980 [DEBUG] [http-nio-9527-exec-7] com.xiaoyu.dao.ConsumerMapper.selectById [BaseJdbcLogger.java : 137] ==> Parameters: 18(Integer)
+2025-06-11 18:06:54,980 [DEBUG] [http-nio-9527-exec-5] com.xiaoyu.dao.FavoriteMapper.selectByConsumerId [BaseJdbcLogger.java : 137] ==>  Preparing: select id,consumer_id,type,song_id,song_list_id,create_time from favorite where consumer_id = ?
+2025-06-11 18:06:54,981 [DEBUG] [http-nio-9527-exec-5] com.xiaoyu.dao.FavoriteMapper.selectByConsumerId [BaseJdbcLogger.java : 137] ==> Parameters: 18(Integer)
+2025-06-11 18:06:54,983 [DEBUG] [http-nio-9527-exec-5] com.xiaoyu.dao.FavoriteMapper.selectByConsumerId [BaseJdbcLogger.java : 137] <==      Total: 1
+2025-06-11 18:06:54,985 [DEBUG] [http-nio-9527-exec-7] com.xiaoyu.dao.ConsumerMapper.selectById [BaseJdbcLogger.java : 137] <==      Total: 1
+2025-06-11 18:06:55,000 [DEBUG] [http-nio-9527-exec-6] com.xiaoyu.dao.SongMapper.selectById [BaseJdbcLogger.java : 137] ==>  Preparing: select id,singer_id,name,introduction,create_time,update_time,picture,url,lyric from song where id = ?
+2025-06-11 18:06:55,000 [DEBUG] [http-nio-9527-exec-6] com.xiaoyu.dao.SongMapper.selectById [BaseJdbcLogger.java : 137] ==> Parameters: 21(Integer)
+2025-06-11 18:06:55,005 [DEBUG] [http-nio-9527-exec-6] com.xiaoyu.dao.SongMapper.selectById [BaseJdbcLogger.java : 137] <==      Total: 1
+2025-06-11 18:07:00,512 [DEBUG] [http-nio-9527-exec-8] com.xiaoyu.dao.SongListMapper.selectAll [BaseJdbcLogger.java : 137] ==>  Preparing: select id,title,pic,introduction,style from song_list
+2025-06-11 18:07:00,513 [DEBUG] [http-nio-9527-exec-8] com.xiaoyu.dao.SongListMapper.selectAll [BaseJdbcLogger.java : 137] ==> Parameters: 
+2025-06-11 18:07:00,515 [DEBUG] [http-nio-9527-exec-10] com.xiaoyu.dao.SingerMapper.selectAll [BaseJdbcLogger.java : 137] ==>  Preparing: select id,name,sex,location,introduction,avatar,birthday from singer
+2025-06-11 18:07:00,515 [DEBUG] [http-nio-9527-exec-10] com.xiaoyu.dao.SingerMapper.selectAll [BaseJdbcLogger.java : 137] ==> Parameters: 
+2025-06-11 18:07:00,516 [DEBUG] [http-nio-9527-exec-8] com.xiaoyu.dao.SongListMapper.selectAll [BaseJdbcLogger.java : 137] <==      Total: 10
+2025-06-11 18:07:00,519 [DEBUG] [http-nio-9527-exec-10] com.xiaoyu.dao.SingerMapper.selectAll [BaseJdbcLogger.java : 137] <==      Total: 5
+2025-06-11 18:07:00,542 [WARN] [http-nio-9527-exec-9] com.alibaba.druid.pool.DruidAbstractDataSource [DruidAbstractDataSource.java : 1489] discard long time none received connection. , jdbcUrl : jdbc:mysql://localhost:3306/music?useUnicode=true&characterEncoding=UTF-8&allowMultiQueries=true&useSSL=false, version : 1.2.2, lastPacketReceivedIdleMillis : 77878
+2025-06-11 18:07:00,543 [DEBUG] [http-nio-9527-exec-9] com.xiaoyu.dao.BannerMapper.getTop4Banner [BaseJdbcLogger.java : 137] ==>  Preparing: select id,url,is_show,create_time,update_time from banner where is_show != 0 order by create_time desc limit 0,4
+2025-06-11 18:07:00,543 [DEBUG] [http-nio-9527-exec-9] com.xiaoyu.dao.BannerMapper.getTop4Banner [BaseJdbcLogger.java : 137] ==> Parameters: 
+2025-06-11 18:07:00,545 [DEBUG] [http-nio-9527-exec-9] com.xiaoyu.dao.BannerMapper.getTop4Banner [BaseJdbcLogger.java : 137] <==      Total: 0

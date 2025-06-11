@@ -1,7 +1,7 @@
-#  Music Dreamer悦享音乐
+# SpringBoot+Vue2音乐网站
 
 #### Description
-{**When you're done, you can delete the content in this README and update the file with details for others getting started with your repository**}
+基于SpringBoot+Vue2开发的在线音乐网站
 
 #### Software Architecture
 Software architecture description
