@@ -248,7 +248,7 @@ export default {
         },
         prev() {     // 上一曲
             if (this.listIndex != -1 && this.songsList.length > 1) { // 当前歌曲只有一首歌或者不存在的歌曲的情况
-                if (this.listIndex > 0) { // 不是第一首歌 
+                if (this.listIndex > 0) { // 不是第一首歌
                     this.$store.commit("setListIndex", this.listIndex - 1); // 返回上一首
                 } else {
                     // 第一首歌
@@ -259,7 +259,7 @@ export default {
         },
         next() {     // 下一曲
             if (this.listIndex != -1 && this.songsList.length > 1) { // 当前歌曲只有一首歌或者不存在的歌曲的情况
-                if (this.listIndex < this.songsList.length - 1) { // 不是最后一首歌 
+                if (this.listIndex < this.songsList.length - 1) { // 不是最后一首歌
                     this.$store.commit("setListIndex", this.listIndex + 1); // 返回下一首
                 } else {
                     // 当前最后一首歌
@@ -349,5 +349,5 @@ export default {
 </script>
 
 <style lang="scss" scoped>
-@import '@/assets/css/play-bar.scss'
+@import '../assets/css/play-bar.scss'
 </style>

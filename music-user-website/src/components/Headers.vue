@@ -126,7 +126,7 @@ export default {
 .nickName{
     color: #67757f;
     font-size: 15px;
-    font-weight: 600px;
+    font-weight: 600;
 }
-@import '@/assets/css/the-header.scss'
+@import '../assets/css/the-header.scss'
 </style>

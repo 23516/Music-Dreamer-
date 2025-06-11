@@ -116,5 +116,5 @@ export default {
     cursor: pointer;
 }
 
-@import '@/assets/css/sign-up.scss'
+@import '../assets/css/sign-up.scss';
 </style>

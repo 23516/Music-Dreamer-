@@ -43,5 +43,5 @@ export default {
 </script>
 
 <style lang="scss" scoped>
-@import '@/assets/css/the-aside.scss'
+@import '../assets/css/the-aside.scss';
 </style>

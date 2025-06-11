@@ -48,7 +48,7 @@
 </template>
 
 <script>
-import { mapGetters } from 'vuex'; 
+import { mapGetters } from 'vuex';
 import {mixin} from '@/mixins/utils'
 import { selectAllCommentBySongListId, selectAllCommentBySongId, setComment, selectConsumerById, setUp } from '@/api/http'
 export default {
@@ -107,7 +107,7 @@ export default {
                 }).catch((error) => {
                     console.log(error);
                 });
-                
+
             } else {
                 this.$notify({
                     message: "请先登录后，再进行评论",
@@ -198,5 +198,5 @@ export default {
     border-bottom:2px solid #ccc;
     padding: 10px;
 }
-@import '@/assets/css/comment.scss'
+@import '../assets/css/comment.scss';
 </style>

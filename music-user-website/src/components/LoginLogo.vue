@@ -13,5 +13,5 @@ export default {
 </script>
 
 <style lang="scss" scoped>
-@import '@/assets/css/login-logo.scss'
+@import '../assets/css/login-logo.scss';
 </style>

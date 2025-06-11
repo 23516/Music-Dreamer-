@@ -16,5 +16,5 @@
 </script>
 
 <style lang="scss" scoped>
-@import '@/assets/css/the-footer.scss'
+@import '../assets/css/the-footer.scss';
 </style>

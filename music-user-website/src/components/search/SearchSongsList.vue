@@ -47,5 +47,5 @@ export default {
 </script>
 
 <style lang="scss" scoped>
-@import '@/assets/css/search-song-lists.scss'
+@import '../../assets/css/search-song-lists.scss'
 </style>

@@ -2,7 +2,7 @@
     <!-- <div class="scroll-top" @click="scrollTop">
          <div class="box-in"></div>
     </div> -->
-   
+
     <el-backtop :bottom='100'>
         <div>
            <i class='el-icon-top'></i>
@@ -22,5 +22,5 @@ export default {
 </script>
 
 <style lang="scss" scoped>
-@import '@/assets/css/scroll-top.scss'
+@import '../assets/css/scroll-top.scss';
 </style>
