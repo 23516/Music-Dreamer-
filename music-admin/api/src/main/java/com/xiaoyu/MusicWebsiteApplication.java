@@ -7,7 +7,6 @@ import tk.mybatis.spring.annotation.MapperScan;
 /**
  * @author YuSir
  * @version 1.0
- * @description: TODO
  * @date 2022/10/18 21:59
  */
 @SpringBootApplication
