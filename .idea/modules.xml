@@ -2,7 +2,9 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/music-admin/music-server.iml" filepath="$PROJECT_DIR$/music-admin/music-server.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/music-streamer-enjoys-music.iml" filepath="$PROJECT_DIR$/.idea/music-streamer-enjoys-music.iml" />
+      <module fileurl="file://$PROJECT_DIR$/music-admin/nacos-server/nacos-server.iml" filepath="$PROJECT_DIR$/music-admin/nacos-server/nacos-server.iml" />
     </modules>
   </component>
 </project>
