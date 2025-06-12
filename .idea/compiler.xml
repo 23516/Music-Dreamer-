@@ -11,10 +11,11 @@
         <module name="service" />
         <module name="mapper" />
         <module name="api" />
-        <module name="nacos-server" />
+        <module name="gateway" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
+      <module name="nacos-server" target="1.8" />
       <module name="user-service" target="1.8" />
     </bytecodeTargetLevel>
   </component>
@@ -22,6 +23,7 @@
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
       <module name="api" options="-parameters" />
       <module name="common" options="-parameters" />
+      <module name="gateway" options="-parameters" />
       <module name="mapper" options="-parameters" />
       <module name="nacos-server" options="-parameters" />
       <module name="pojo" options="-parameters" />

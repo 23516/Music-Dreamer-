@@ -19,6 +19,10 @@ spring:
       maxActive: 10
       minIdle: 0
       maxWait: 60000
+  application:
+    name: music-service
+  nacos:
+    server-addr: localhost:8848
   jackson:
     date-format: yyyy-MM-dd HH:mm:ss
     time-zone: GMT+8

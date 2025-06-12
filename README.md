@@ -1,4 +1,4 @@
-# SpringBoot+Vue2音乐网站
+cd# SpringBoot+Vue2音乐网站
 
 #### 1、介绍
 本项目基于Java语言进行开发，前端使用`Vue2`、`Element UI`，后端使用`Springboot`、`Mybatis`等技术进行开发，数据库采用`MySQL`数据库

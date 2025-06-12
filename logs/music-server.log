@@ -329,3 +329,44 @@
 2025-06-12 11:29:47,422 [DEBUG] [http-nio-9527-exec-4] com.xiaoyu.dao.SongListMapper.selectAll [BaseJdbcLogger.java : 137] <==      Total: 10
 2025-06-12 11:30:50,937 [INFO] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource [DruidDataSource.java : 2032] {dataSource-1} closing ...
 2025-06-12 11:30:50,941 [INFO] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource [DruidDataSource.java : 2104] {dataSource-1} closed
+2025-06-12 16:02:55,190 [INFO] [main] com.xiaoyu.MusicWebsiteApplication [StartupInfoLogger.java : 55] Starting MusicWebsiteApplication using Java 1.8.0_351 on LAPTOP-SRUL6ICU with PID 68072 (D:\aaaaa\java\IdeaProjects\music-streamer-enjoys-music\music-admin\api\target\classes started by aaa in D:\aaaaa\java\IdeaProjects\music-streamer-enjoys-music)
+2025-06-12 16:02:55,195 [INFO] [main] com.xiaoyu.MusicWebsiteApplication [SpringApplication.java : 640] No active profile set, falling back to 1 default profile: "default"
+2025-06-12 16:02:56,776 [WARN] [main] org.mybatis.spring.mapper.ClassPathMapperScanner [Logger.java : 44] No MyBatis mapper was found in '[com.xiaoyu]' package. Please check your configuration.
+2025-06-12 16:02:56,852 [INFO] [main] org.springframework.cloud.context.scope.GenericScope [GenericScope.java : 283] BeanFactory id=83e6d5c7-3e1b-3485-91d7-cdcd7d4f5970
+2025-06-12 16:02:57,370 [INFO] [main] org.springframework.boot.web.embedded.tomcat.TomcatWebServer [TomcatWebServer.java : 108] Tomcat initialized with port(s): 9527 (http)
+2025-06-12 16:02:57,382 [INFO] [main] org.apache.catalina.core.StandardService [DirectJDKLog.java : 173] Starting service [Tomcat]
+2025-06-12 16:02:57,383 [INFO] [main] org.apache.catalina.core.StandardEngine [DirectJDKLog.java : 173] Starting Servlet engine: [Apache Tomcat/9.0.58]
+2025-06-12 16:02:57,507 [INFO] [main] o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/] [DirectJDKLog.java : 173] Initializing Spring embedded WebApplicationContext
+2025-06-12 16:02:57,508 [INFO] [main] o.s.b.web.servlet.context.ServletWebServerApplicationContext [ServletWebServerApplicationContext.java : 290] Root WebApplicationContext: initialization completed in 2245 ms
+2025-06-12 16:02:57,631 [INFO] [main] c.a.d.spring.boot.autoconfigure.DruidDataSourceAutoConfigure [DruidDataSourceAutoConfigure.java : 56] Init DruidDataSource
+2025-06-12 16:02:58,068 [INFO] [main] com.alibaba.druid.pool.DruidDataSource [DruidDataSource.java : 985] {dataSource-1} inited
+2025-06-12 16:03:00,180 [INFO] [main] tk.mybatis.mapper.autoconfigure.MapperCacheDisabler [MapperCacheDisabler.java : 60] Clear tk.mybatis.mapper.util.MsUtil CLASS_CACHE cache.
+2025-06-12 16:03:00,182 [INFO] [main] tk.mybatis.mapper.autoconfigure.MapperCacheDisabler [MapperCacheDisabler.java : 60] Clear tk.mybatis.mapper.genid.GenIdUtil CACHE cache.
+2025-06-12 16:03:00,183 [INFO] [main] tk.mybatis.mapper.autoconfigure.MapperCacheDisabler [MapperCacheDisabler.java : 60] Clear tk.mybatis.mapper.version.VersionUtil CACHE cache.
+2025-06-12 16:03:00,184 [INFO] [main] tk.mybatis.mapper.autoconfigure.MapperCacheDisabler [MapperCacheDisabler.java : 83] Clear EntityHelper entityTableMap cache.
+2025-06-12 16:03:01,236 [INFO] [main] org.springframework.boot.web.embedded.tomcat.TomcatWebServer [TomcatWebServer.java : 220] Tomcat started on port(s): 9527 (http) with context path ''
+2025-06-12 16:03:01,269 [INFO] [main] com.alibaba.cloud.nacos.registry.NacosServiceRegistry [NacosServiceRegistry.java : 75] nacos registry, DEFAULT_GROUP music-service 192.168.203.200:9527 register finished
+2025-06-12 16:03:02,071 [INFO] [main] com.xiaoyu.MusicWebsiteApplication [StartupInfoLogger.java : 61] Started MusicWebsiteApplication in 8.433 seconds (JVM running for 9.681)
+2025-06-12 16:10:51,623 [INFO] [http-nio-9527-exec-1] o.a.catalina.core.ContainerBase.[Tomcat].[localhost].[/] [DirectJDKLog.java : 173] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-06-12 16:10:51,624 [INFO] [http-nio-9527-exec-1] org.springframework.web.servlet.DispatcherServlet [FrameworkServlet.java : 525] Initializing Servlet 'dispatcherServlet'
+2025-06-12 16:10:51,626 [INFO] [http-nio-9527-exec-1] org.springframework.web.servlet.DispatcherServlet [FrameworkServlet.java : 547] Completed initialization in 2 ms
+2025-06-12 16:10:54,437 [WARN] [http-nio-9527-exec-3] com.alibaba.druid.pool.DruidAbstractDataSource [DruidAbstractDataSource.java : 1489] discard long time none received connection. , jdbcUrl : jdbc:mysql://localhost:3306/music?useUnicode=true&characterEncoding=UTF-8&allowMultiQueries=true&useSSL=false, version : 1.2.2, lastPacketReceivedIdleMillis : 476367
+2025-06-12 16:10:54,437 [WARN] [http-nio-9527-exec-4] com.alibaba.druid.pool.DruidAbstractDataSource [DruidAbstractDataSource.java : 1489] discard long time none received connection. , jdbcUrl : jdbc:mysql://localhost:3306/music?useUnicode=true&characterEncoding=UTF-8&allowMultiQueries=true&useSSL=false, version : 1.2.2, lastPacketReceivedIdleMillis : 476354
+2025-06-12 16:10:54,437 [WARN] [http-nio-9527-exec-5] com.alibaba.druid.pool.DruidAbstractDataSource [DruidAbstractDataSource.java : 1489] discard long time none received connection. , jdbcUrl : jdbc:mysql://localhost:3306/music?useUnicode=true&characterEncoding=UTF-8&allowMultiQueries=true&useSSL=false, version : 1.2.2, lastPacketReceivedIdleMillis : 476359
+2025-06-12 16:10:54,452 [DEBUG] [http-nio-9527-exec-3] com.xiaoyu.dao.SongListMapper.selectAll [BaseJdbcLogger.java : 137] ==>  Preparing: select id,title,pic,introduction,style from song_list
+2025-06-12 16:10:54,453 [DEBUG] [http-nio-9527-exec-4] com.xiaoyu.dao.BannerMapper.getTop4Banner [BaseJdbcLogger.java : 137] ==>  Preparing: select id,url,is_show,create_time,update_time from banner where is_show != 0 order by create_time desc limit 0,4
+2025-06-12 16:10:54,460 [DEBUG] [http-nio-9527-exec-5] com.xiaoyu.dao.SingerMapper.selectAll [BaseJdbcLogger.java : 137] ==>  Preparing: select id,name,sex,location,introduction,avatar,birthday from singer
+2025-06-12 16:10:54,489 [DEBUG] [http-nio-9527-exec-5] com.xiaoyu.dao.SingerMapper.selectAll [BaseJdbcLogger.java : 137] ==> Parameters: 
+2025-06-12 16:10:54,489 [DEBUG] [http-nio-9527-exec-4] com.xiaoyu.dao.BannerMapper.getTop4Banner [BaseJdbcLogger.java : 137] ==> Parameters: 
+2025-06-12 16:10:54,489 [DEBUG] [http-nio-9527-exec-3] com.xiaoyu.dao.SongListMapper.selectAll [BaseJdbcLogger.java : 137] ==> Parameters: 
+2025-06-12 16:10:54,523 [DEBUG] [http-nio-9527-exec-3] com.xiaoyu.dao.SongListMapper.selectAll [BaseJdbcLogger.java : 137] <==      Total: 10
+2025-06-12 16:10:54,525 [DEBUG] [http-nio-9527-exec-4] com.xiaoyu.dao.BannerMapper.getTop4Banner [BaseJdbcLogger.java : 137] <==      Total: 2
+2025-06-12 16:10:54,526 [DEBUG] [http-nio-9527-exec-5] com.xiaoyu.dao.SingerMapper.selectAll [BaseJdbcLogger.java : 137] <==      Total: 5
+2025-06-12 16:13:24,787 [WARN] [Thread-10] com.alibaba.nacos.common.notify.NotifyCenter [NotifyCenter.java : 145] [NotifyCenter] Start destroying Publisher
+2025-06-12 16:13:24,790 [WARN] [Thread-10] com.alibaba.nacos.common.notify.NotifyCenter [NotifyCenter.java : 162] [NotifyCenter] Destruction of the end
+2025-06-12 16:13:24,792 [WARN] [Thread-4] com.alibaba.nacos.common.http.HttpClientBeanHolder [HttpClientBeanHolder.java : 108] [HttpClientBeanHolder] Start destroying common HttpClient
+2025-06-12 16:13:24,794 [WARN] [Thread-4] com.alibaba.nacos.common.http.HttpClientBeanHolder [HttpClientBeanHolder.java : 114] [HttpClientBeanHolder] Destruction of the end
+2025-06-12 16:13:25,193 [INFO] [SpringApplicationShutdownHook] com.alibaba.cloud.nacos.registry.NacosServiceRegistry [NacosServiceRegistry.java : 94] De-registering from Nacos Server now...
+2025-06-12 16:13:25,197 [INFO] [SpringApplicationShutdownHook] com.alibaba.cloud.nacos.registry.NacosServiceRegistry [NacosServiceRegistry.java : 114] De-registration finished.
+2025-06-12 16:13:33,768 [INFO] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource [DruidDataSource.java : 2032] {dataSource-1} closing ...
+2025-06-12 16:13:33,780 [INFO] [SpringApplicationShutdownHook] com.alibaba.druid.pool.DruidDataSource [DruidDataSource.java : 2104] {dataSource-1} closed
