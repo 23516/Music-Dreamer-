@@ -12,12 +12,7 @@ import tk.mybatis.mapper.entity.Example;
 
 import java.util.List;
 
-/**
- * @author YuSir
- * @version 1.0
- * @description: TODO
- * @date 2022/10/18 22:43
- */
+
 @Service
 public class AdminServiceImpl implements AdminService {
 

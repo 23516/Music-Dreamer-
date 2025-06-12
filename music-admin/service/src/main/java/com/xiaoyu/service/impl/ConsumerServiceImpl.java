@@ -8,12 +8,7 @@ import org.springframework.stereotype.Service;
 
 import java.util.List;
 
-/**
- * @author YuSir
- * @version 1.0
- * @description: 前端用户
- * @date 2022/11/6 14:38
- */
+
 @Service
 public class ConsumerServiceImpl implements ConsumerService {
 

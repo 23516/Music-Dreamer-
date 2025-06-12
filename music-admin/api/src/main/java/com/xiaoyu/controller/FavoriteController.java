@@ -10,10 +10,8 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 /**
- * @author YuSir
  * @version 1.0
- * @description: TODO
- * @date 2022/11/18 15:33
+ * @description: 收藏
  */
 @RestController
 @RequestMapping("/favorite")

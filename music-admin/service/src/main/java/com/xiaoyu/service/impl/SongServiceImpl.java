@@ -8,12 +8,7 @@ import org.springframework.stereotype.Service;
 
 import java.util.List;
 
-/**
- * @author YuSir
- * @version 1.0
- * @description: TODO
- * @date 2022/10/18 22:43
- */
+
 @Service
 public class SongServiceImpl implements SongService {
 

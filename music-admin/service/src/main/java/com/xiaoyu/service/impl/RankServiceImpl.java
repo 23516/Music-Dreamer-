@@ -6,12 +6,7 @@ import com.xiaoyu.service.RankService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-/**
- * @author YuSir
- * @version 1.0
- * @description: TODO
- * @date 2022/11/15 10:36
- */
+
 @Service
 public class RankServiceImpl implements RankService {
 

@@ -15,10 +15,9 @@ import java.util.List;
 import java.util.UUID;
 
 /**
- * @author YuSir
+
  * @version 1.0
- * @description: TODO
- * @date 2022/11/5 21:51
+ * @description: 歌单
  */
 @RestController
 @RequestMapping("/songList")

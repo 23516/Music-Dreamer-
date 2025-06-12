@@ -8,12 +8,7 @@ import org.springframework.stereotype.Service;
 
 import java.util.List;
 
-/**
- * @author YuSir
- * @version 1.0
- * @description: TODO
- * @date 2022/11/15 16:16
- */
+
 @Service
 public class CommentServiceImpl implements CommentService {
 

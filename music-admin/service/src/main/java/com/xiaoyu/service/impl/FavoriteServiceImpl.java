@@ -8,12 +8,7 @@ import org.springframework.stereotype.Service;
 
 import java.util.List;
 
-/**
- * @author YuSir
- * @version 1.0
- * @description: TODO
- * @date 2022/11/18 15:31
- */
+
 @Service
 public class FavoriteServiceImpl implements FavoriteService {
 

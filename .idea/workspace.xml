@@ -17,15 +17,44 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="125edecc-d8e3-45b7-8df1-75f566ae390b" name="更改" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/music-admin/nacos-server/nacos-server.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/music-admin/nacos-server/src/main/resources/bootstrap.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/images/NacosServerApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/logs/music-server.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/music-server.log" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/music-admin/api/src/main/java/com/xiaoyu/MusicWebsiteApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/api/src/main/java/com/xiaoyu/MusicWebsiteApplication.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/music-admin/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/api/src/main/java/com/xiaoyu/config/CorsConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/api/src/main/java/com/xiaoyu/config/CorsConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/api/src/main/java/com/xiaoyu/controller/AdminController.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/api/src/main/java/com/xiaoyu/controller/AdminController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/api/src/main/java/com/xiaoyu/controller/BannerController.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/api/src/main/java/com/xiaoyu/controller/BannerController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/api/src/main/java/com/xiaoyu/controller/CommentController.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/api/src/main/java/com/xiaoyu/controller/CommentController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/api/src/main/java/com/xiaoyu/controller/ConsumerController.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/api/src/main/java/com/xiaoyu/controller/ConsumerController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/api/src/main/java/com/xiaoyu/controller/FavoriteController.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/api/src/main/java/com/xiaoyu/controller/FavoriteController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/api/src/main/java/com/xiaoyu/controller/ListSongController.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/api/src/main/java/com/xiaoyu/controller/ListSongController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/api/src/main/java/com/xiaoyu/controller/RankController.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/api/src/main/java/com/xiaoyu/controller/RankController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/api/src/main/java/com/xiaoyu/controller/SingerController.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/api/src/main/java/com/xiaoyu/controller/SingerController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/api/src/main/java/com/xiaoyu/controller/SongController.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/api/src/main/java/com/xiaoyu/controller/SongController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/api/src/main/java/com/xiaoyu/controller/SongListController.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/api/src/main/java/com/xiaoyu/controller/SongListController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/api/target/classes/com/xiaoyu/MusicWebsiteApplication.class" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/api/target/classes/com/xiaoyu/MusicWebsiteApplication.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/common/src/main/java/com/xiaoyu/utils/CaptchaUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/common/src/main/java/com/xiaoyu/utils/CaptchaUtils.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/common/src/main/java/com/xiaoyu/utils/FileUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/common/src/main/java/com/xiaoyu/utils/FileUtils.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/mapper/src/main/java/com/xiaoyu/general/BaseDao.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/mapper/src/main/java/com/xiaoyu/general/BaseDao.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/pojo/src/main/java/com/xiaoyu/pojo/Admin.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/pojo/src/main/java/com/xiaoyu/pojo/Admin.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/pojo/src/main/java/com/xiaoyu/pojo/Banner.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/pojo/src/main/java/com/xiaoyu/pojo/Banner.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/pojo/src/main/java/com/xiaoyu/pojo/Comment.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/pojo/src/main/java/com/xiaoyu/pojo/Comment.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/pojo/src/main/java/com/xiaoyu/pojo/Consumer.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/pojo/src/main/java/com/xiaoyu/pojo/Consumer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/pojo/src/main/java/com/xiaoyu/pojo/Favorite.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/pojo/src/main/java/com/xiaoyu/pojo/Favorite.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/pojo/src/main/java/com/xiaoyu/pojo/ListSong.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/pojo/src/main/java/com/xiaoyu/pojo/ListSong.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/pojo/src/main/java/com/xiaoyu/pojo/Rank.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/pojo/src/main/java/com/xiaoyu/pojo/Rank.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/pojo/src/main/java/com/xiaoyu/pojo/Singer.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/pojo/src/main/java/com/xiaoyu/pojo/Singer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/pojo/src/main/java/com/xiaoyu/pojo/Song.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/pojo/src/main/java/com/xiaoyu/pojo/Song.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/pojo/src/main/java/com/xiaoyu/pojo/SongList.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/pojo/src/main/java/com/xiaoyu/pojo/SongList.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/service/src/main/java/com/xiaoyu/service/impl/AdminServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/service/src/main/java/com/xiaoyu/service/impl/AdminServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/service/src/main/java/com/xiaoyu/service/impl/BannerServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/service/src/main/java/com/xiaoyu/service/impl/BannerServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/service/src/main/java/com/xiaoyu/service/impl/CommentServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/service/src/main/java/com/xiaoyu/service/impl/CommentServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/service/src/main/java/com/xiaoyu/service/impl/ConsumerServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/service/src/main/java/com/xiaoyu/service/impl/ConsumerServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/service/src/main/java/com/xiaoyu/service/impl/FavoriteServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/service/src/main/java/com/xiaoyu/service/impl/FavoriteServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/service/src/main/java/com/xiaoyu/service/impl/ListSongServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/service/src/main/java/com/xiaoyu/service/impl/ListSongServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/service/src/main/java/com/xiaoyu/service/impl/RankServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/service/src/main/java/com/xiaoyu/service/impl/RankServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/service/src/main/java/com/xiaoyu/service/impl/SingerServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/service/src/main/java/com/xiaoyu/service/impl/SingerServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/music-admin/service/src/main/java/com/xiaoyu/service/impl/SongServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/music-admin/service/src/main/java/com/xiaoyu/service/impl/SongServiceImpl.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,37 +67,38 @@
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "customColor": "",
-  "associatedIndex": 8
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 8
+}</component>
   <component name="ProjectId" id="2yO5EKxgwZFj9d6TjuN062qvEv7" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
     <option name="sortKey" value="BY_TIME_DESCENDING" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Maven.music-server [clean].executor": "Run",
-    "RequestMappingsPanelOrder0": "0",
-    "RequestMappingsPanelOrder1": "1",
-    "RequestMappingsPanelWidth0": "75",
-    "RequestMappingsPanelWidth1": "75",
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "Spring Boot.NacosServerApplication.executor": "Run",
-    "git-widget-placeholder": "6391",
-    "kotlin-language-version-configured": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Maven.music-server [clean].executor&quot;: &quot;Run&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Spring Boot.MusicWebsiteApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.NacosServerApplication.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;6391&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="D:\aaaaa\java\IdeaProjects\music-streamer-enjoys-music\music-admin\user-service\src\main\java\com\xiaoyu\controller" />
@@ -108,7 +138,8 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1749692668779</updated>
-      <workItem from="1749692677632" duration="4544000" />
+      <workItem from="1749692677632" duration="5898000" />
+      <workItem from="1749708929380" duration="1574000" />
     </task>
     <servers />
   </component>

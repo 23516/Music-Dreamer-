@@ -4,10 +4,8 @@ import cn.hutool.captcha.CaptchaUtil;
 import cn.hutool.captcha.LineCaptcha;
 
 /**
- * @author YuSir
  * @version 1.0
  * @description: 图形验证码
- * @date 2022/11/13 15:21
  */
 public class CaptchaUtils{
 

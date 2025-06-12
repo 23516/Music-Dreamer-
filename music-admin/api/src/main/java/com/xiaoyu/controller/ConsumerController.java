@@ -15,10 +15,8 @@ import java.util.List;
 import java.util.UUID;
 
 /**
- * @author YuSir
  * @version 1.0
  * @description: 前端用户
- * @date 2022/11/6 14:42
  */
 @RestController
 @RequestMapping("/consumer")
